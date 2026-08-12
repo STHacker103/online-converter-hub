@@ -1,16 +1,17 @@
 # Online Converter Hub
 
-A premium SaaS workspace for PDF productivity — convert, compress, merge, protect, edit, and ask documents questions. Designed as serious software, not a download farm.
+A premium SaaS workspace for PDF productivity — convert, compress, merge, protect, edit, and ask documents questions.
+
+**Online PDF Tools · Convert PDF Online · Compress PDF · Merge PDF Online · Free PDF Editor**
 
 ## Stack
 
 - Next.js 14 (App Router) + TypeScript
-- Tailwind CSS
-- Framer Motion
-- pdf-lib / @cantoo/pdf-lib (in-browser processing)
-- Lucide icons
+- Tailwind CSS + Framer Motion
+- In-browser PDF processing (`@cantoo/pdf-lib`)
+- Secure no-retention `/api/process` worker
 
-## Run
+## Run locally
 
 ```bash
 npm install
@@ -19,15 +20,21 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000).
 
-## Product notes
+```bash
+npm run build
+npm start
+```
 
-- Core PDF actions (merge, split, extract, delete, organize, watermark, sign, annotate, protect, unlock, images → PDF) run **in the browser**. Files do not need to leave the device.
-- `/api/process` demonstrates a secure, no-retention worker for server-side rewrite.
-- Auth and history persist in `localStorage` so the workspace can be evaluated without a remote database.
-- Free plan: 5 actions / day, 15 MB. Pro and Business unlock higher ceilings in the UI.
+## Product
 
-## Scripts
+- 28 tools across conversion, management, optimization, security, editing, and AI
+- Drag-and-drop workspace with progress, download, and history
+- Dashboard: files, favorites, subscription, settings
+- Free / Pro / Business plans
+- SEO: metadata, sitemap, robots, JSON-LD
 
-- `npm run dev` — development
-- `npm run build` — production build
-- `npm run start` — serve the build
+Core PDF actions (merge, split, extract, organize, watermark, sign, protect, images → PDF) run **in the browser**. Files do not need to leave the device.
+
+## License
+
+Private product source. All rights reserved unless otherwise agreed.
